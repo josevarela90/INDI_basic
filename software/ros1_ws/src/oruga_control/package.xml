@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>oruga_control</name>
+  <version>1.0.0</version>
+  <description>ROS 1 serial bridge and predefined motion controller for the INDI tracked mobile base.</description>
+
+  <maintainer email="indi-research@example.invalid">INDI Research Team</maintainer>
+  <license>Proprietary</license>
+
+  <author>José Varela-Aldás</author>
+  <author>Christian P. Carvajal</author>
+  <author>Josué Cadena</author>
+  <author>Carolina del Valle-Soto</author>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>geometry_msgs</depend>
+  <depend>roscpp</depend>
+  <depend>rospy</depend>
+  <depend>std_msgs</depend>
+
+  <export/>
+</package>

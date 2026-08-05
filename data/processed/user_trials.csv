@@ -1,0 +1,14 @@
+participant_id,age,role,assigned_tasks,completed_tasks,total_time_min,errors,assistance_requests,overall_rating_1_to_5
+P01,19,visitor,2,2,6.1,0,0,5
+P02,37,faculty,2,1,5.1,1,1,3
+P03,45,faculty,2,1,6.3,1,1,4
+P04,31,faculty,2,2,5.8,0,0,5
+P05,35,visitor,2,2,6.0,0,0,5
+P06,29,visitor,2,2,4.7,0,0,5
+P07,21,student,2,1,3.9,1,1,3
+P08,21,student,1,1,3.0,0,0,3
+P09,22,student,1,1,3.5,0,0,5
+P10,20,student,1,1,3.7,0,0,5
+P11,19,student,1,0,3.1,1,1,3
+P12,21,student,1,1,3.9,0,0,5
+P13,22,student,1,1,3.7,0,0,5

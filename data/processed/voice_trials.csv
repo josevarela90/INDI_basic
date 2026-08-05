@@ -1,0 +1,21 @@
+condition,trial,query_category,outcome,observation,response_quality,latency_s
+quiet,1,laboratories,correct,,high,2.26
+quiet,2,laboratories,correct,,high,3.6
+quiet,3,laboratories,correct,,high,3.1
+quiet,4,laboratories,correct,,high,3.5
+quiet,5,laboratories,correct,,high,2.56
+quiet,6,academic_programs,correct,,high,6.91
+quiet,7,academic_programs,false_negative,no detecto solicitud,null,
+quiet,8,academic_programs,correct,,high,6.08
+quiet,9,academic_programs,correct,,high,8.3
+quiet,10,academic_programs,correct,,high,6.23
+conversational_noise,1,laboratories,correct,,high,3.2
+conversational_noise,2,laboratories,correct,,high,3.15
+conversational_noise,3,laboratories,false_positive,detecto voz cercana,incorrect,
+conversational_noise,4,laboratories,correct,,high,3.5
+conversational_noise,5,laboratories,correct,,high,4.24
+conversational_noise,6,academic_programs,false_negative,no detecto solicitud,null,7.4
+conversational_noise,7,academic_programs,correct,,high,
+conversational_noise,8,academic_programs,correct,,high,7.25
+conversational_noise,9,academic_programs,false_positive,detecto voz cercana,incorrect,
+conversational_noise,10,academic_programs,correct,,high,9.6

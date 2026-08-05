@@ -1,0 +1,19 @@
+<launch>
+  <arg name="port" default="/dev/ttyACM0"/>
+  <arg name="baud" default="115200"/>
+  <arg name="wheel_radius" default="0.0270"/>
+  <arg name="half_track" default="0.095"/>
+  <arg name="cmd_term" default="&#10;"/>
+  <arg name="debug_raw" default="false"/>
+
+  <node pkg="oruga_control" type="oruga_base_node" name="oruga_base_node" output="screen" required="true">
+    <param name="port" value="$(arg port)"/>
+    <param name="baud" value="$(arg baud)" type="int"/>
+    <param name="r" value="$(arg wheel_radius)" type="double"/>
+    <param name="b" value="$(arg half_track)" type="double"/>
+    <param name="cmd_term" value="$(arg cmd_term)" type="str"/>
+    <param name="debug_raw" value="$(arg debug_raw)" type="bool"/>
+  </node>
+
+  <node pkg="oruga_control" type="indi_ctrl.py" name="indi_ctrl" output="screen" required="true"/>
+</launch>

@@ -1,0 +1,7 @@
+metric,value,unit,source_value,notes
+total_mass,2.37,kg,"2,37Kg",maxima capacidad de 3Kg
+dimensions,39 x 27 x 69.5,cm,"39 x 27 x 69,5 cm",
+maximum_speed,0.4,m/s,"0,4 m/s",limita para evitar cambios bruscos
+continuous_operation,27,min,27 minutos de uso continuo,se consideró limite de autonomia cuando la bateria esta en 40% (11V)
+test_session_duration,3-7,min,3-7 minutos,incluye interaccion y movimientos
+routes_executed,76,count,76,2 o 3 recorridos por prueba

@@ -1,0 +1,5 @@
+# HRI application dependencies (ROS Python packages are installed through ROS)
+openai>=1.0,<3
+SpeechRecognition>=3.10,<4
+Kivy>=2.1,<3
+PyAudio>=0.2.13,<1

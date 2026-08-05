@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite the associated INDI publication and this repository."
+title: "INDI: LLM-Enabled Campus Guide Robot"
+type: software
+version: 1.0.0
+date-released: 2026-08-05
+authors:
+  - family-names: Varela-Aldás
+    given-names: José
+  - family-names: Carvajal
+    given-names: Christian P.
+  - family-names: Cadena
+    given-names: Josué
+  - family-names: del Valle-Soto
+    given-names: Carolina
+repository-code: "https://github.com/REPLACE_WITH_ORGANIZATION/INDI-campus-guide-robot"
+keywords:
+  - human-robot interaction
+  - service robot
+  - ROS
+  - large language model
+  - campus guide robot
