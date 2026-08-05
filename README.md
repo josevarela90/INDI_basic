@@ -25,11 +25,11 @@ PID wheel-speed control.
   <img src="assets/images/indi_evolution.png" width="900" alt="Evolution from CAD concept to current INDI prototype">
 </p>
 
-## Video demonstration
+## Video
 
 [![Watch the INDI robot demonstration](assets/images/video_thumbnail.jpg)](https://www.youtube.com/shorts/-ZNSN0YCx-U)
 
-Click the image to open the YouTube Short.
+
 
 ## Key capabilities
 
