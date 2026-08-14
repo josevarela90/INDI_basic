@@ -12,7 +12,7 @@
 INDI is a mobile service robot developed to provide visitors with information
 about laboratories and academic programs at the Technology, Innovation, and
 Entrepreneurship Campus of Universidad Tecnológica Indoamérica. The platform
-combines Spanish speech interaction, synthesized responses, an 8-inch
+combines Spanish speech interaction, synthesized responses, an 7-inch
 interactive display, expressive visual states, head motion, a tracked mobile
 base, ROS 1 coordination, serial communication, encoder feedback, and embedded
 PID wheel-speed control.
@@ -50,7 +50,7 @@ PID wheel-speed control.
 | High-level computer | NVIDIA Jetson Nano |
 | Low-level controller | Arduino Uno |
 | Locomotion | 2 × DFRobot FIT0521 12 V DC motors with encoders and tracks |
-| Display | EVICIV 8-inch touchscreen |
+| Display | EVICIV 7-inch touchscreen |
 | Head actuation | DS3230 digital servo |
 | Audio | Microphone and 12 W speaker |
 | Power | 2 × 4S 2.2 Ah LiPo batteries with 12 V regulation |
